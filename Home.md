@@ -1,0 +1,1 @@
+# Dependency Update Notifier (Gradle Plugin) - Wiki
